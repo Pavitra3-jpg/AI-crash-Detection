@@ -1,0 +1,8 @@
+!cat << EOF > requirements.txt
+opencv-python
+numpy
+requests
+ultralytics
+torch
+torchvision
+EOF
